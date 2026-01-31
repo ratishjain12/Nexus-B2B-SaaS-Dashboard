@@ -1,0 +1,5 @@
+{
+  "name": "Nexus SaaS Dashboard",
+  "description": "A production-grade, responsive B2B SaaS dashboard featuring analytics, user management, activity logs, and settings. Built with React, Tailwind CSS, and Recharts.",
+  "requestFramePermissions": []
+}
